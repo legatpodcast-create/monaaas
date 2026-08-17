@@ -1,0 +1,6 @@
+{
+  "name": "دستیار نسخه‌خوانی تکنسین داروخانه",
+  "description": "سامانه هوشمند نسخه‌خوانی و پیشنهاد دارو بر اساس حروف، شکل دارویی، دوز و پایگاه داده جامع دارویی ایران",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
